@@ -2,7 +2,7 @@
 [license-link]: ../../blob/main/LICENSE
 [stars-link]: ../../stargazers
 [vid-link]: https://www.youtube.com/shorts/CCbY_ETwFss
-[website-link]: https://spark-games.co.uk
+[website-link]: https://spark-apps.co
 [coffee-link]: https://buymeacoffee.com/spark88
 [bug-link]: ../../issues
 [release-link]: ../../releases
